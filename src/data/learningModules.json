@@ -1,0 +1,380 @@
+[
+  {
+    "id": "cardiovascular-pathway",
+    "systemId": "cardiovascular",
+    "title": "Blood Flow & Great Vessels",
+    "subtitle": "Trace systemic and pulmonary circulation from the four cardiac chambers to the aorta and venae cavae.",
+    "estimatedMinutes": 5,
+    "steps": [
+      {
+        "id": "cv-1",
+        "structureId": "heart",
+        "title": "1. The Four-Chambered Heart",
+        "learningObjective": "Locate the heart in the middle mediastinum tilted toward the left fifth intercostal space.",
+        "beginnerNote": "The right side of your heart pumps low-oxygen blood to your lungs, while the thicker left side pumps oxygen-rich blood throughout your whole body.",
+        "clinicalNote": "Observe how the right ventricle sits predominantly anteriorly behind the sternum while the left ventricle forms the cardiac apex and left border.",
+        "keyTakeaway": "Two serial pumps inside one organ: right heart drives pulmonary low-pressure flow; left heart drives high-pressure systemic perfusion."
+      },
+      {
+        "id": "cv-2",
+        "structureId": "pulmonary-arteries",
+        "title": "2. Pulmonary Arterial Trunk",
+        "learningObjective": "Follow deoxygenated blood rising out of the right ventricle toward both lung hila.",
+        "beginnerNote": "Even though 'artery' usually means oxygen-rich blood, the pulmonary arteries carry dark venous blood away from the heart to collect fresh oxygen.",
+        "clinicalNote": "Notice the pulmonary trunk bifurcating inferior to the aortic arch—a classic anatomical window for saddle pulmonary emboli.",
+        "keyTakeaway": "Arteries always carry blood AWAY from the heart; pulmonary arteries carry deoxygenated blood."
+      },
+      {
+        "id": "cv-3",
+        "structureId": "pulmonary-veins",
+        "title": "3. Pulmonary Venous Return",
+        "learningObjective": "Identify the four valveless pulmonary veins entering the posterior left atrium.",
+        "beginnerNote": "Once blood fills with oxygen inside lung air sacs, four pulmonary veins rush that bright-red blood back into the left atrium.",
+        "clinicalNote": "Two superior and two inferior pulmonary veins empty directly into the smooth posterior left atrium; focal ectopic firing at these ostia triggers atrial fibrillation.",
+        "keyTakeaway": "Veins carry blood TOWARD the heart; pulmonary veins return freshly oxygenated blood."
+      },
+      {
+        "id": "cv-4",
+        "structureId": "aorta",
+        "title": "4. The Systemic Aorta",
+        "learningObjective": "Trace the ascending aorta, aortic arch, descending thoracic aorta, and abdominal aorta.",
+        "beginnerNote": "Leaving the left ventricle, the giant aorta arches over like a candy cane to feed your head, arms, and every torso organ below.",
+        "clinicalNote": "The arch gives rise sequentially to brachiocephalic, left common carotid, and left subclavian arteries before piercing the T12 aortic hiatus.",
+        "keyTakeaway": "The thick elastic media of the aorta converts pulsatile cardiac systole into continuous arterial pressure."
+      },
+      {
+        "id": "cv-5",
+        "structureId": "superior-vena-cava",
+        "title": "5. Superior & Inferior Venous Return",
+        "learningObjective": "Examine venous return above the diaphragm into the superior vena cava.",
+        "beginnerNote": "Used blood from your head, neck, and arms drains down into the short wide superior vena cava just right of the aorta.",
+        "clinicalNote": "Together with the abdominal/thoracic IVC returning blood from the lower body, systemic venous return converges exclusively into the right atrium.",
+        "keyTakeaway": "Systemic arterial pressure dissipates across capillaries, returning gently via wide low-pressure venae cavae."
+      }
+    ]
+  },
+  {
+    "id": "respiratory-mechanics",
+    "systemId": "respiratory",
+    "title": "Airway Tree & Mechanics of Breathing",
+    "subtitle": "Follow inspired air from the nasal vestibule and larynx down the bronchial tree to the lungs and diaphragm.",
+    "estimatedMinutes": 5,
+    "steps": [
+      {
+        "id": "resp-1",
+        "structureId": "nasal-cavity",
+        "title": "1. Nasal Conditioning Chamber",
+        "learningObjective": "Inspect the nasal mucosa and conchae filtering inspired ambient air.",
+        "beginnerNote": "Scroll-shaped ridges inside your nose spin incoming air to warm it to body temperature and trap dust before it reaches delicate lungs.",
+        "clinicalNote": "Rich vascularity over the inferior turbinates and Kiesselbach's nasal septal plexus enables rapid heat exchange but predisposes to anterior epistaxis.",
+        "keyTakeaway": "Conditioned upper-airway airflow protects fragile lower respiratory epithelium."
+      },
+      {
+        "id": "resp-2",
+        "structureId": "larynx",
+        "title": "2. Laryngeal Guard & Phonation",
+        "learningObjective": "Examine the thyroid and cricoid cartilages forming the larynx in the anterior neck.",
+        "beginnerNote": "Your voice box guards the windpipe entrance—closing tightly when you swallow and vibrating thin vocal folds when you speak.",
+        "clinicalNote": "The complete cricoid cartilage ring at C6 anchors the airway lumen; the cricothyroid membrane just above it serves as the emergency surgical airway site.",
+        "keyTakeaway": "The larynx separates digestive swallowing pathways from continuous airway patency."
+      },
+      {
+        "id": "resp-3",
+        "structureId": "trachea",
+        "title": "3. Trachea & Carina",
+        "learningObjective": "Trace the midline C-ringed trachea descending anterior to the esophagus.",
+        "beginnerNote": "Stiff C-shaped cartilage rings hold your windpipe wide open so it never collapses on deep inhalation.",
+        "clinicalNote": "At the sternal angle (T4–T5), the trachea splits at the carina into asymmetric mainstem bronchi.",
+        "keyTakeaway": "Cartilage rings preserve patency while posterior trachealis muscle permits esophageal dilation."
+      },
+      {
+        "id": "resp-4",
+        "structureId": "bronchi",
+        "title": "4. Asymmetric Main Bronchi",
+        "learningObjective": "Compare the steeper right main bronchus with the more horizontal left main bronchus.",
+        "beginnerNote": "Notice how the right airway branch drops down more steeply and wider than the left—forming a straighter chute into the right lung.",
+        "clinicalNote": "Clinical correlate: aspirated peanuts, teeth, or gastric contents lodge far more frequently in the right mainstem or basal segmental bronchi.",
+        "keyTakeaway": "Asymmetric bronchial angles explain right-sided predominance of aspiration pneumonia."
+      },
+      {
+        "id": "resp-5",
+        "structureId": "right-lung",
+        "title": "5. Three Right Lobes vs. Two Left Lobes",
+        "learningObjective": "Compare lobar organization of the right lung with the cardiac-notched left lung.",
+        "beginnerNote": "The right lung holds three roomy lobes above the liver, whereas the left lung makes room for the heart with a cozy notch and two lobes.",
+        "clinicalNote": "Obscuration of the right heart border indicates right middle lobe disease, while lingular pneumonia affects the inferior anterior aspect of the left upper lobe.",
+        "keyTakeaway": "Thoracic viscera share tightly adapted spatial geometry between heart, diaphragm, and lung lobes."
+      },
+      {
+        "id": "resp-6",
+        "structureId": "diaphragm",
+        "title": "6. The Inspiratory Diaphragm",
+        "learningObjective": "Observe the dome-shaped thoracic diaphragm directly beneath the heart and lungs.",
+        "beginnerNote": "When your dome-shaped diaphragm contracts downward like a syringe plunger, chest volume expands and air rushes smoothly into both lungs.",
+        "clinicalNote": "Contraction accounts for ~75% of quiet tidal volume; phrenic nerve supply arises high in the neck at C3–C5.",
+        "keyTakeaway": "Negative intrathoracic pressure driven by diaphragmatic descent pulls fresh air passively into alveoli."
+      }
+    ]
+  },
+  {
+    "id": "digestive-journey",
+    "systemId": "digestive",
+    "title": "The Gastrointestinal & Hepatobiliary Tract",
+    "subtitle": "Follow ingested nutrients from esophageal transport through acid churning, enzymatic digestion, liver processing, and colonic reabsorption.",
+    "estimatedMinutes": 6,
+    "steps": [
+      {
+        "id": "dig-1",
+        "structureId": "esophagus",
+        "title": "1. Posterior Mediastinal Esophagus",
+        "learningObjective": "Track the esophagus descending directly behind the trachea and heart down to T10.",
+        "beginnerNote": "Waves of muscular squeezing push chewed food steadily down this collapsible tube behind your heart into the stomach.",
+        "clinicalNote": "Lies immediately posterior to the left atrium—transesophageal echocardiography uses this acoustic window; portal hypertension distends distal esophageal varices.",
+        "keyTakeaway": "Coordinated peristalsis and sphincters ensure unidirectional bolus propulsion."
+      },
+      {
+        "id": "dig-2",
+        "structureId": "stomach",
+        "title": "2. Gastric Reservoir & Acid Churning",
+        "learningObjective": "Inspect the J-shaped stomach anchored left of midline beneath the diaphragm.",
+        "beginnerNote": "Your stomach tumbles meals in harsh acid and digestive enzymes to sterilize germs and turn solids into thick chyme.",
+        "clinicalNote": "Remember its anatomic neighbors: left liver lobe anteriorly, splenic artery and pancreas directly behind the lesser sac.",
+        "keyTakeaway": "Gastric acid, mucus protection, and pepsin prepare proteins for intestinal absorption."
+      },
+      {
+        "id": "dig-3",
+        "structureId": "liver",
+        "title": "3. Hepatic Metabolic Processing",
+        "learningObjective": "Examine the massive right and left hepatic lobes tucked under the right costal margin.",
+        "beginnerNote": "Every nutrient absorbed from your gut travels first through your liver for detoxification, sugar storage, and protein building before entering general circulation.",
+        "clinicalNote": "Notice the liver spans across midline into the epigastrium; gallbladder tucks seamlessly along its inferior visceral fossa.",
+        "keyTakeaway": "Dual arterial-portal inflow enables systemic blood chemistry control and continuous bile production."
+      },
+      {
+        "id": "dig-4",
+        "structureId": "pancreas",
+        "title": "4. Pancreas & Biliary Convergence",
+        "learningObjective": "Locate the retroperitoneal pancreas stretching between duodenal C-loop and spleen.",
+        "beginnerNote": "Tucked behind the stomach, the pancreas pours enzymes and baking-soda-like buffer into the duodenum while balancing blood sugar with insulin.",
+        "clinicalNote": "Look how the pancreatic head hugs the duodenum while the common bile duct traverses head parenchyma before entering the major duodenal papilla.",
+        "keyTakeaway": "Exocrine digestion and endocrine glucose regulation co-reside in one retroperitoneal organ."
+      },
+      {
+        "id": "dig-5",
+        "structureId": "small-intestine",
+        "title": "5. Small Intestinal Nutrient Absorption",
+        "learningObjective": "Trace the C-shaped duodenum into coiled jejunoileal loops occupying the central abdomen.",
+        "beginnerNote": "Thousands of microscopic finger-like villi inside these central coils absorb ~90% of calories, vitamins, and electrolytes.",
+        "clinicalNote": "The retroperitoneal duodenum transitions to mobile intraperitoneal jejunum at the suspensory ligament of Treitz (upper vs. lower GI bleed landmark).",
+        "keyTakeaway": "Enormous folded mucosal surface area drives rapid macromolecule assimilation."
+      },
+      {
+        "id": "dig-6",
+        "structureId": "large-intestine",
+        "title": "6. Colonic Water Reclamation",
+        "learningObjective": "Follow the picture-frame ascent, transverse sweep, descent, and sigmoid coil of the colon.",
+        "beginnerNote": "Circling around the edges of your belly, the large intestine reclaims final water and houses vitamin-making beneficial gut microbes.",
+        "clinicalNote": "Notice ascending and descending colons sit secondarily retroperitoneal whereas transverse and sigmoid colons swing cleanly on mesocolons.",
+        "keyTakeaway": "Fluid balance, electrolyte salvage, and microbial symbiosis conclude digestive transit."
+      }
+    ]
+  },
+  {
+    "id": "skeletal-framework",
+    "systemId": "skeletal",
+    "title": "Axial Protection & Appendicular Levers",
+    "subtitle": "Master the core bony axis (skull, spine, thorax, pelvis) and long-bone lever mechanics of the limbs.",
+    "estimatedMinutes": 5,
+    "steps": [
+      {
+        "id": "skel-1",
+        "structureId": "skull",
+        "title": "1. Cranial Vault & Mandible",
+        "learningObjective": "Observe the fused cranial vault shielding the brain and the hinged mandible below.",
+        "beginnerNote": "Twenty-one interlocked head bones form a hard shell for your brain and eyes, while one hinged jaw bone lets you talk and chew.",
+        "clinicalNote": "At the lateral pterion junction of four cranial bones runs the anterior division of the middle meningeal artery—classic site of epidural hemorrhage.",
+        "keyTakeaway": "Suture rigidity guards neural tissue while bilateral TMJs permit tri-planar mastication."
+      },
+      {
+        "id": "skel-2",
+        "structureId": "spine",
+        "title": "2. Segmented Vertebral Axis",
+        "learningObjective": "Examine the regional transition across cervical, thoracic, lumbar, and sacral segments.",
+        "beginnerNote": "Notice how vertebrae gradually get chunkier from delicate neck bones down to massive lumbar blocks holding up your upper torso.",
+        "clinicalNote": "Lordotic cervical/lumbar curves counterbalance kyphotic thoracic/sacral curves to position body center-of-mass over the hips.",
+        "keyTakeaway": "Vertebral morphology reflects progressive caudal weight loading and regional mobility."
+      },
+      {
+        "id": "skel-3",
+        "structureId": "rib-cage",
+        "title": "3. Protective Thoracic Cage",
+        "learningObjective": "Trace ribs curving from thoracic vertebrae to costal cartilages and sternum.",
+        "beginnerNote": "Flexible front rib cartilage lets your chest wall rise like a bucket handle each time you inhale deeply.",
+        "clinicalNote": "Remember the neurovascular bundle (VAN: Vein, Artery, Nerve) runs strictly inside each rib's inferior subcostal groove—needle decompression enters superior to a rib.",
+        "keyTakeaway": "Elastic costal cartilage pairs visceral armor with dynamic respiratory expansion."
+      },
+      {
+        "id": "skel-4",
+        "structureId": "humerus",
+        "title": "4. Upper-Limb Mobility vs. Forearm Pivot",
+        "learningObjective": "Compare the ball-and-socket glenohumeral humerus with radius/ulna below.",
+        "beginnerNote": "Your long upper arm bone trades joint depth for dramatic 360° reach so your hand can work anywhere around you.",
+        "clinicalNote": "Three high-yield nerve hazards hug the humerus: axillary nerve (surgical neck), radial nerve (spiral groove), ulnar nerve (medial epicondyle).",
+        "keyTakeaway": "Mobility over stability characterizes the upper appendicular skeleton."
+      },
+      {
+        "id": "skel-5",
+        "structureId": "femur",
+        "title": "5. Weight-Bearing Lower Limb",
+        "learningObjective": "Inspect the angled femoral neck and medial shaft inclination down to the patella and tibia.",
+        "beginnerNote": "Unlike your shoulder, the thick thigh bone locks deeply inside the hip socket and angles inward so your knees track smoothly underneath your center of gravity.",
+        "clinicalNote": "Femoral neck fractures disrupt fragile retinacular blood supply ascending along the capsule, threatening femoral head avascular necrosis.",
+        "keyTakeaway": "The pelvic girdle, femur, and tibia prioritize bipedal load transfer and stability."
+      }
+    ]
+  },
+  {
+    "id": "muscular-biomechanics",
+    "systemId": "muscular",
+    "title": "Functional Antagonists & Core Mechanics",
+    "subtitle": "Explore opposing anterior/posterior muscle compartments driving upper-body reach, core bracing, and lower-limb propulsion.",
+    "estimatedMinutes": 5,
+    "steps": [
+      {
+        "id": "musc-1",
+        "structureId": "pectoralis-major",
+        "title": "1. Anterior Shoulder & Chest Drive",
+        "learningObjective": "Inspect the convergent fibers of pectoralis major spanning sternum and clavicle to humerus.",
+        "beginnerNote": "Broad chest fibers gather into one flat twisted tendon on your upper arm bone to sweep your arm strongly forward and inward.",
+        "clinicalNote": "Forms the anterior axillary wall; pairs antagonistically against latissimus dorsi and posterior deltoid during horizontal push-pull mechanics.",
+        "keyTakeaway": "Convergent muscle geometry concentrates wide thoracic force onto a narrow humeral lever."
+      },
+      {
+        "id": "musc-2",
+        "structureId": "biceps-brachii",
+        "title": "2. Elbow Flexor–Extensor Antagonism",
+        "learningObjective": "Compare anterior biceps brachii with posterior triceps brachii across the humerus.",
+        "beginnerNote": "Front arm biceps pull to bend your elbow and twist your palm up; back arm triceps fire oppositely to straighten and lock the arm.",
+        "clinicalNote": "Biceps insertion onto the radial tuberosity explains why maximal biceps torque peaks during simultaneous supination and flexion.",
+        "keyTakeaway": "Reciprocal inhibition allows opposing flexor and extensor compartments to produce smooth graded control."
+      },
+      {
+        "id": "musc-3",
+        "structureId": "trapezius",
+        "title": "3. Posterior Scapular Stabilizers",
+        "learningObjective": "Examine upper trapezius draping down toward broad latissimus dorsi across the back.",
+        "beginnerNote": "These sweeping upper and lower back muscles anchor your free-gliding shoulder blades tightly onto your rib cage.",
+        "clinicalNote": "Remember cranial nerve XI motor control of trapezius versus thoracodorsal plexus control of latissimus dorsi.",
+        "keyTakeaway": "Muscular stabilization converts a mobile floating scapula into a solid launchpad for arm motion."
+      },
+      {
+        "id": "musc-4",
+        "structureId": "quadriceps-femoris",
+        "title": "4. Thigh Antagonists: Quads vs. Hamstrings",
+        "learningObjective": "Inspect the four anterior thigh heads converging onto the patellar mechanism.",
+        "beginnerNote": "Four huge front thigh muscles pull over the kneecap like a pulley to straighten your leg against gravity, balanced behind by the hamstrings.",
+        "clinicalNote": "Vastus medialis oblique provides final 15° terminal knee extension stabilization keeping the patella centered inside the trochlear groove.",
+        "keyTakeaway": "Balanced anterior-posterior thigh torque guards knee joint stability during deceleration and sprinting."
+      },
+      {
+        "id": "musc-5",
+        "structureId": "gastrocnemius",
+        "title": "5. Dual-Layer Calf & Venous Pump",
+        "learningObjective": "Examine superficial twin-headed gastrocnemius overlying deep slow-twitch soleus.",
+        "beginnerNote": "Your outer calf brings explosive jump power while the hidden soleus muscle underneath tirelessly keeps you balanced standing up.",
+        "clinicalNote": "Compression of valveless soleal sinuses during ankle plantarflexion sustains upward venous return against gravity.",
+        "keyTakeaway": "Fast-twitch biarticular power paired with slow-twitch postural endurance optimizes bipedal standing and running."
+      }
+    ]
+  },
+  {
+    "id": "neurovascular-integration",
+    "systemId": "nervous",
+    "title": "Central Command & Peripheral Highways",
+    "subtitle": "Follow neural signaling from cerebral cortex and brainstem through spinal enlargements out to major arm, autonomic, and leg nerves.",
+    "estimatedMinutes": 4,
+    "steps": [
+      {
+        "id": "nerv-1",
+        "structureId": "brain",
+        "title": "1. Cerebrum, Cerebellum & Brainstem",
+        "learningObjective": "Inspect the three macro-divisions housed inside the cranial vault.",
+        "beginnerNote": "Folded cerebral hemispheres power conscious thought and movement, the cerebellum fine-tunes balance, and the brainstem automates breathing and heart rate.",
+        "clinicalNote": "Observe posterior fossa proximity: cerebellum and brainstem share confined infratentorial space beneath the tentorium cerebelli.",
+        "keyTakeaway": "Hierarchical division balances voluntary cortical complexity with brainstem survival reflexes."
+      },
+      {
+        "id": "nerv-2",
+        "structureId": "spinal-cord",
+        "title": "2. Spinal Conduit & Conus Level",
+        "learningObjective": "Trace the spinal cord descending safely down inside the vertebral canal.",
+        "beginnerNote": "Protected inside stacked vertebrae, the spinal cord stops around your lower back waist (L1–L2), fanning out into nerve roots below.",
+        "clinicalNote": "Because vertebral bone growth outpaces cord elongation, adult lumbar puncture safely targets the L3–L4 or L4–L5 interspace below L1–L2.",
+        "keyTakeaway": "Spinal cord termination around L1–L2 provides a safe subarachnoid lumbar CSF window."
+      },
+      {
+        "id": "nerv-3",
+        "structureId": "vagus-nerve",
+        "title": "3. Autonomic Vagus Nerve",
+        "learningObjective": "Follow cranial nerve X descending from the neck alongside carotid vessels into thorax and gut.",
+        "beginnerNote": "Called 'the wanderer', the vagus nerve travels from your brain all the way down into your chest and digestive organs to slow heart rate and digest food.",
+        "clinicalNote": "Left recurrent laryngeal branch wraps inferiorly beneath the aortic arch; thoracic mediastinal pathology commonly manifests as left vocal cord hoarseness.",
+        "keyTakeaway": "Parasympathetic brainstem outflow travels remotely through thoracoabdominal cavities."
+      },
+      {
+        "id": "nerv-4",
+        "structureId": "sciatic-nerve",
+        "title": "4. Sciatic Nerve Course",
+        "learningObjective": "Trace the massive paired sciatic trunks descending down the posterior pelvis and thighs.",
+        "beginnerNote": "A thumb-thick electrical cable emerging below the hip muscle to power every hamstring, calf, and foot movement.",
+        "clinicalNote": "Posteromedial gluteal danger zones risk direct injection injury; always target the superolateral gluteal quadrant.",
+        "keyTakeaway": "Lumbosacral nerve roots fuse into the body's thickest peripheral nerve trunk."
+      }
+    ]
+  },
+  {
+    "id": "urogenital-anatomy",
+    "systemId": "urinary",
+    "title": "Renal Filtration & Pelvis Comparative Anatomy",
+    "subtitle": "Explore retroperitoneal renal filtration, urinary transport, and male/female pelvic reproductive architecture.",
+    "estimatedMinutes": 5,
+    "steps": [
+      {
+        "id": "uro-1",
+        "structureId": "kidneys",
+        "title": "1. Retroperitoneal Kidneys",
+        "learningObjective": "Notice the asymmetric vertical level of right vs. left kidney posterior to the gut.",
+        "beginnerNote": "Notice how the right kidney sits slightly lower than the left to make room for the giant liver above it!",
+        "clinicalNote": "Encased in perirenal fat and Gerota fascia flanking T12–L3; lower poles remain partially unprotected below the 12th rib.",
+        "keyTakeaway": "High renal blood flow (~20–25% cardiac output) continuously maintains extracellular fluid homeostasis."
+      },
+      {
+        "id": "uro-2",
+        "structureId": "ureters",
+        "title": "2. Ureteral Peristalsis & Stone Constrictions",
+        "learningObjective": "Trace bilateral ureters descending over pelvic brim into the bladder base.",
+        "beginnerNote": "Muscular waves milk urine drop by drop down these slender tubes into the bladder, even if you lie flat or upside down.",
+        "clinicalNote": "Three physiologic narrowings—UPJ, pelvic brim crossing iliac bifurcation, and UVJ—predict where renal calculi lodge.",
+        "keyTakeaway": "Active smooth muscle peristalsis plus oblique intramural valve geometry prevent backward reflux."
+      },
+      {
+        "id": "uro-3",
+        "structureId": "urinary-bladder",
+        "title": "3. Distensible Urinary Bladder",
+        "learningObjective": "Inspect the bladder nested directly behind the pubic symphysis.",
+        "beginnerNote": "Special elastic wall cells stretch smoothly outward as urine collects behind your front hip bones.",
+        "clinicalNote": "Compare its close inferior prostate relationship in the Male Atlas against superior uterine apposition in the Female Atlas.",
+        "keyTakeaway": "Pelvic compartmentalization creates sex-specific clinical exam and surgical relationships."
+      },
+      {
+        "id": "uro-4",
+        "structureId": "uterus",
+        "title": "4. Female Pelvis & Uterus (Auto-Female View)",
+        "learningObjective": "Switch to the Female model view to inspect uterus, ovaries, and fallopian tubes within the broader female pelvis.",
+        "beginnerNote": "Sitting right above and behind the bladder inside a wider pelvic ring, the muscular uterus links directly to twin egg-catching fallopian tubes and ovaries.",
+        "clinicalNote": "Observe the broader pelvic inlet, anteverted uterine fundus over the bladder dome, and posterior vaginal fornix relation.",
+        "keyTakeaway": "Interactive male-female comparison reveals key sexually dimorphic bony and visceral relationships."
+      }
+    ]
+  }
+]

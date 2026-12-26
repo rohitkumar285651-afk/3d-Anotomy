@@ -1,0 +1,802 @@
+{
+  "model": "adult-female",
+  "source": "HuBMAP Human Reference Atlas 3D Reference Object Library (VH_Female)",
+  "license": "CC-BY-4.0",
+  "bounds": {
+    "min": [
+      -0.4895,
+      -0.7948,
+      -0.2226
+    ],
+    "max": [
+      0.4778,
+      0.8716,
+      0.1067
+    ]
+  },
+  "entries": [
+    {
+      "id": "f-skin",
+      "name": "Body Surface (Female Skin)",
+      "file": "skin.glb",
+      "system": "integumentary",
+      "curatedId": "body-surface",
+      "color": "#dca98f",
+      "isSkin": true,
+      "bounds": {
+        "min": [
+          -0.4895,
+          -0.7948,
+          -0.2226
+        ],
+        "max": [
+          0.4778,
+          0.8716,
+          0.1067
+        ],
+        "center": [
+          -0.0058,
+          0.0384,
+          -0.058
+        ],
+        "radius": 0.9774
+      }
+    },
+    {
+      "id": "f-brain",
+      "name": "Brain (Female Reference)",
+      "latinName": "Encephalon",
+      "file": "brain.glb",
+      "system": "nervous",
+      "curatedId": "brain",
+      "color": "#ebae9d",
+      "bounds": {
+        "min": [
+          -0.0746,
+          0.711,
+          -0.1481
+        ],
+        "max": [
+          0.0617,
+          0.8571,
+          0.0189
+        ],
+        "center": [
+          -0.0065,
+          0.7841,
+          -0.0646
+        ],
+        "radius": 0.1302
+      }
+    },
+    {
+      "id": "f-spinal-cord",
+      "name": "Spinal Cord",
+      "latinName": "Medulla spinalis",
+      "file": "spinal_cord.glb",
+      "system": "nervous",
+      "curatedId": "spinal-cord",
+      "color": "#facc15",
+      "bounds": {
+        "min": [
+          -0.0162,
+          0.3019,
+          -0.1457
+        ],
+        "max": [
+          0.0017,
+          0.7108,
+          -0.0638
+        ],
+        "center": [
+          -0.0072,
+          0.5064,
+          -0.1047
+        ],
+        "radius": 0.2087
+      }
+    },
+    {
+      "id": "f-heart",
+      "name": "Heart",
+      "latinName": "Cor",
+      "file": "heart.glb",
+      "system": "cardiovascular",
+      "curatedId": "heart",
+      "color": "#c83c3c",
+      "bounds": {
+        "min": [
+          -0.0349,
+          0.3891,
+          -0.1066
+        ],
+        "max": [
+          0.1076,
+          0.499,
+          -0.0051
+        ],
+        "center": [
+          0.0363,
+          0.4441,
+          -0.0559
+        ],
+        "radius": 0.1033
+      }
+    },
+    {
+      "id": "f-vasculature",
+      "name": "Major Blood Vasculature",
+      "latinName": "Systema cardiovasculare",
+      "file": "vasculature.glb",
+      "system": "cardiovascular",
+      "curatedId": "aorta",
+      "color": "#b83232",
+      "bounds": {
+        "min": [
+          -0.0895,
+          -0.0157,
+          -0.1512
+        ],
+        "max": [
+          0.1032,
+          0.7835,
+          0.0336
+        ],
+        "center": [
+          0.0068,
+          0.3839,
+          -0.0588
+        ],
+        "radius": 0.4213
+      }
+    },
+    {
+      "id": "f-lungs",
+      "name": "Lungs",
+      "latinName": "Pulmones",
+      "file": "lungs.glb",
+      "system": "respiratory",
+      "curatedId": "right-lung",
+      "color": "#e59a98",
+      "bounds": {
+        "min": [
+          -0.1305,
+          0.3671,
+          -0.1564
+        ],
+        "max": [
+          0.1206,
+          0.5901,
+          -0.0038
+        ],
+        "center": [
+          -0.0049,
+          0.4786,
+          -0.0801
+        ],
+        "radius": 0.1844
+      }
+    },
+    {
+      "id": "f-trachea",
+      "name": "Trachea",
+      "latinName": "Trachea",
+      "file": "trachea.glb",
+      "system": "respiratory",
+      "curatedId": "trachea",
+      "color": "#e4cbb8",
+      "bounds": {
+        "min": [
+          -0.0217,
+          0.515,
+          -0.0911
+        ],
+        "max": [
+          0.0049,
+          0.6237,
+          -0.0145
+        ],
+        "center": [
+          -0.0084,
+          0.5694,
+          -0.0528
+        ],
+        "radius": 0.0678
+      }
+    },
+    {
+      "id": "f-larynx",
+      "name": "Larynx",
+      "latinName": "Larynx",
+      "file": "larynx.glb",
+      "system": "respiratory",
+      "curatedId": "larynx",
+      "color": "#d8c5b4",
+      "bounds": {
+        "min": [
+          -0.0325,
+          0.6035,
+          -0.0433
+        ],
+        "max": [
+          0.0139,
+          0.6639,
+          -0.0033
+        ],
+        "center": [
+          -0.0093,
+          0.6337,
+          -0.0233
+        ],
+        "radius": 0.043
+      }
+    },
+    {
+      "id": "f-bronchi",
+      "name": "Main Bronchi",
+      "latinName": "Bronchi principales",
+      "file": "bronchi.glb",
+      "system": "respiratory",
+      "curatedId": "bronchi",
+      "color": "#dfc6b4",
+      "bounds": {
+        "min": [
+          -0.0465,
+          0.4809,
+          -0.1044
+        ],
+        "max": [
+          0.0463,
+          0.5356,
+          -0.0733
+        ],
+        "center": [
+          -0.0001,
+          0.5083,
+          -0.0889
+        ],
+        "radius": 0.056
+      }
+    },
+    {
+      "id": "f-liver",
+      "name": "Liver",
+      "latinName": "Hepar",
+      "file": "liver.glb",
+      "system": "digestive",
+      "curatedId": "liver",
+      "color": "#9c4b3c",
+      "bounds": {
+        "min": [
+          -0.1349,
+          0.2625,
+          -0.1538
+        ],
+        "max": [
+          0.1122,
+          0.4325,
+          0.0124
+        ],
+        "center": [
+          -0.0113,
+          0.3475,
+          -0.0707
+        ],
+        "radius": 0.1714
+      }
+    },
+    {
+      "id": "f-gallbladder",
+      "name": "Gallbladder",
+      "latinName": "Vesica biliaris",
+      "file": "gallbladder.glb",
+      "system": "digestive",
+      "curatedId": "gallbladder",
+      "color": "#7fa35a",
+      "bounds": {
+        "min": [
+          -0.0893,
+          0.2562,
+          -0.0716
+        ],
+        "max": [
+          -0.0484,
+          0.2941,
+          -0.0196
+        ],
+        "center": [
+          -0.0689,
+          0.2752,
+          -0.0456
+        ],
+        "radius": 0.0381
+      }
+    },
+    {
+      "id": "f-pancreas",
+      "name": "Pancreas",
+      "latinName": "Pancreas",
+      "file": "pancreas.glb",
+      "system": "digestive",
+      "curatedId": "pancreas",
+      "color": "#d99b5c",
+      "bounds": {
+        "min": [
+          -0.054,
+          0.2375,
+          -0.1121
+        ],
+        "max": [
+          0.1181,
+          0.2954,
+          -0.0276
+        ],
+        "center": [
+          0.0321,
+          0.2665,
+          -0.0699
+        ],
+        "radius": 0.1001
+      }
+    },
+    {
+      "id": "f-spleen",
+      "name": "Spleen",
+      "latinName": "Splen",
+      "file": "spleen.glb",
+      "system": "lymphatic",
+      "curatedId": "spleen",
+      "color": "#8f444c",
+      "bounds": {
+        "min": [
+          0.0368,
+          0.2856,
+          -0.1532
+        ],
+        "max": [
+          0.1263,
+          0.3879,
+          -0.0823
+        ],
+        "center": [
+          0.0816,
+          0.3367,
+          -0.1177
+        ],
+        "radius": 0.0767
+      }
+    },
+    {
+      "id": "f-small-intestine",
+      "name": "Small Intestine",
+      "latinName": "Intestinum tenue",
+      "file": "small_intestine.glb",
+      "system": "digestive",
+      "curatedId": "small-intestine",
+      "color": "#d8937b",
+      "bounds": {
+        "min": [
+          -0.0871,
+          0.0789,
+          -0.0782
+        ],
+        "max": [
+          0.0744,
+          0.2961,
+          0.0218
+        ],
+        "center": [
+          -0.0063,
+          0.1875,
+          -0.0282
+        ],
+        "radius": 0.1443
+      }
+    },
+    {
+      "id": "f-large-intestine",
+      "name": "Large Intestine",
+      "latinName": "Intestinum crassum",
+      "file": "large_intestine.glb",
+      "system": "digestive",
+      "curatedId": "large-intestine",
+      "color": "#c87e66",
+      "bounds": {
+        "min": [
+          -0.1265,
+          -0.0133,
+          -0.1465
+        ],
+        "max": [
+          0.1168,
+          0.2816,
+          0.0469
+        ],
+        "center": [
+          -0.0048,
+          0.1341,
+          -0.0498
+        ],
+        "radius": 0.2142
+      }
+    },
+    {
+      "id": "f-kidney-l",
+      "name": "Left Kidney",
+      "latinName": "Ren sinister",
+      "file": "kidney_l.glb",
+      "system": "urinary",
+      "curatedId": "kidneys",
+      "color": "#9e473f",
+      "bounds": {
+        "min": [
+          0.0401,
+          0.1758,
+          -0.1394
+        ],
+        "max": [
+          0.1132,
+          0.3006,
+          -0.0619
+        ],
+        "center": [
+          0.0766,
+          0.2382,
+          -0.1007
+        ],
+        "radius": 0.0821
+      }
+    },
+    {
+      "id": "f-kidney-r",
+      "name": "Right Kidney",
+      "latinName": "Ren dexter",
+      "file": "kidney_r.glb",
+      "system": "urinary",
+      "curatedId": "kidneys",
+      "color": "#9e473f",
+      "bounds": {
+        "min": [
+          -0.1087,
+          0.1986,
+          -0.1344
+        ],
+        "max": [
+          -0.0353,
+          0.2965,
+          -0.0649
+        ],
+        "center": [
+          -0.072,
+          0.2475,
+          -0.0997
+        ],
+        "radius": 0.0703
+      }
+    },
+    {
+      "id": "f-ureter-l",
+      "name": "Left Ureter",
+      "latinName": "Ureter sinister",
+      "file": "ureter_l.glb",
+      "system": "urinary",
+      "curatedId": "ureters",
+      "color": "#d9b589",
+      "bounds": {
+        "min": [
+          0.0096,
+          0.0091,
+          -0.1184
+        ],
+        "max": [
+          0.0921,
+          0.2751,
+          -0.0512
+        ],
+        "center": [
+          0.0509,
+          0.1421,
+          -0.0848
+        ],
+        "radius": 0.1432
+      }
+    },
+    {
+      "id": "f-ureter-r",
+      "name": "Right Ureter",
+      "latinName": "Ureter dexter",
+      "file": "ureter_r.glb",
+      "system": "urinary",
+      "curatedId": "ureters",
+      "color": "#d9b589",
+      "bounds": {
+        "min": [
+          -0.0862,
+          0.0112,
+          -0.1168
+        ],
+        "max": [
+          -0.0344,
+          0.2739,
+          -0.0536
+        ],
+        "center": [
+          -0.0603,
+          0.1425,
+          -0.0852
+        ],
+        "radius": 0.1375
+      }
+    },
+    {
+      "id": "f-bladder",
+      "name": "Urinary Bladder",
+      "latinName": "Vesica urinaria",
+      "file": "bladder.glb",
+      "system": "urinary",
+      "curatedId": "urinary-bladder",
+      "color": "#d4957e",
+      "bounds": {
+        "min": [
+          -0.0405,
+          -0.018,
+          -0.0593
+        ],
+        "max": [
+          0.0114,
+          0.0262,
+          0.0024
+        ],
+        "center": [
+          -0.0146,
+          0.0041,
+          -0.0284
+        ],
+        "radius": 0.046
+      }
+    },
+    {
+      "id": "f-pelvis",
+      "name": "Female Pelvis",
+      "latinName": "Pelvis feminina",
+      "file": "pelvis.glb",
+      "system": "skeletal",
+      "curatedId": "pelvis",
+      "color": "#e6dcc2",
+      "bounds": {
+        "min": [
+          -0.167,
+          -0.0468,
+          -0.1825
+        ],
+        "max": [
+          0.1498,
+          0.1647,
+          0.0003
+        ],
+        "center": [
+          -0.0086,
+          0.0589,
+          -0.0911
+        ],
+        "radius": 0.2113
+      }
+    },
+    {
+      "id": "f-vertebrae",
+      "name": "Vertebral Column (Spine)",
+      "latinName": "Columna vertebralis",
+      "file": "vertebrae.glb",
+      "system": "skeletal",
+      "curatedId": "spine",
+      "color": "#e6dcc2",
+      "bounds": {
+        "min": [
+          -0.061,
+          0.1245,
+          -0.1745
+        ],
+        "max": [
+          0.0435,
+          0.7179,
+          -0.0412
+        ],
+        "center": [
+          -0.0087,
+          0.4212,
+          -0.1078
+        ],
+        "radius": 0.3086
+      }
+    },
+    {
+      "id": "f-thymus",
+      "name": "Thymus",
+      "latinName": "Thymus",
+      "file": "thymus.glb",
+      "system": "lymphatic",
+      "curatedId": "thymus",
+      "color": "#97bf5a",
+      "bounds": {
+        "min": [
+          -0.0207,
+          0.4441,
+          -0.0504
+        ],
+        "max": [
+          0.0654,
+          0.5677,
+          0.0033
+        ],
+        "center": [
+          0.0224,
+          0.5059,
+          -0.0235
+        ],
+        "radius": 0.0799
+      }
+    },
+    {
+      "id": "f-uterus",
+      "name": "Uterus",
+      "latinName": "Uterus",
+      "file": "uterus.glb",
+      "system": "reproductive",
+      "curatedId": "uterus",
+      "color": "#c46a88",
+      "bounds": {
+        "min": [
+          -0.0397,
+          0.0062,
+          -0.0862
+        ],
+        "max": [
+          0.0127,
+          0.0532,
+          -0.0275
+        ],
+        "center": [
+          -0.0135,
+          0.0297,
+          -0.0568
+        ],
+        "radius": 0.0458
+      }
+    },
+    {
+      "id": "f-ovary-l",
+      "name": "Left Ovary",
+      "latinName": "Ovarium sinistrum",
+      "file": "ovary_l.glb",
+      "system": "reproductive",
+      "curatedId": "ovaries",
+      "color": "#e0a96d",
+      "bounds": {
+        "min": [
+          0.0382,
+          0.049,
+          -0.0507
+        ],
+        "max": [
+          0.0505,
+          0.0729,
+          -0.0402
+        ],
+        "center": [
+          0.0444,
+          0.061,
+          -0.0455
+        ],
+        "radius": 0.0144
+      }
+    },
+    {
+      "id": "f-ovary-r",
+      "name": "Right Ovary",
+      "latinName": "Ovarium dextrum",
+      "file": "ovary_r.glb",
+      "system": "reproductive",
+      "curatedId": "ovaries",
+      "color": "#e0a96d",
+      "bounds": {
+        "min": [
+          -0.0767,
+          0.0489,
+          -0.0508
+        ],
+        "max": [
+          -0.0644,
+          0.0729,
+          -0.0402
+        ],
+        "center": [
+          -0.0706,
+          0.0609,
+          -0.0455
+        ],
+        "radius": 0.0145
+      }
+    },
+    {
+      "id": "f-tube-l",
+      "name": "Left Fallopian Tube",
+      "latinName": "Tuba uterina sinistra",
+      "file": "fallopian_l.glb",
+      "system": "reproductive",
+      "curatedId": "fallopian-tubes",
+      "color": "#d48299",
+      "bounds": {
+        "min": [
+          0.0121,
+          0.0409,
+          -0.052
+        ],
+        "max": [
+          0.0507,
+          0.0854,
+          -0.0335
+        ],
+        "center": [
+          0.0314,
+          0.0631,
+          -0.0428
+        ],
+        "radius": 0.0309
+      }
+    },
+    {
+      "id": "f-tube-r",
+      "name": "Right Fallopian Tube",
+      "latinName": "Tuba uterina dextra",
+      "file": "fallopian_r.glb",
+      "system": "reproductive",
+      "curatedId": "fallopian-tubes",
+      "color": "#d48299",
+      "bounds": {
+        "min": [
+          -0.0737,
+          0.0399,
+          -0.058
+        ],
+        "max": [
+          -0.0393,
+          0.0845,
+          -0.0371
+        ],
+        "center": [
+          -0.0565,
+          0.0622,
+          -0.0475
+        ],
+        "radius": 0.03
+      }
+    },
+    {
+      "id": "f-vagina",
+      "name": "Vagina",
+      "latinName": "Vagina",
+      "file": "vagina.glb",
+      "system": "reproductive",
+      "curatedId": "vagina",
+      "color": "#b8657e",
+      "bounds": {
+        "min": [
+          -0.0345,
+          -0.0521,
+          -0.0904
+        ],
+        "max": [
+          0.01,
+          0.0257,
+          -0.0591
+        ],
+        "center": [
+          -0.0122,
+          -0.0132,
+          -0.0748
+        ],
+        "radius": 0.0475
+      }
+    }
+  ]
+}

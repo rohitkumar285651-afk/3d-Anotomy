@@ -1,0 +1,317 @@
+[
+  {
+    "id": "pectoralis-major",
+    "anatomicalName": "Pectoralis Major Muscle",
+    "commonName": "Chest Muscle",
+    "latinName": "Musculus pectoralis major",
+    "system": "muscular",
+    "category": "muscle",
+    "location": "Broad fan-shaped superficial muscle of the anterior thoracic wall.",
+    "primaryFunction": "Adducts, medially rotates, and flexes the humerus at the shoulder joint; pulls the trunk upward when the arms are fixed overhead.",
+    "structureDescription": "Thick, convergent fan muscle comprising a clavicular head (flexing the extended arm) and a larger sternocostal head (extending/adducting the flexed arm), whose fibers twist 180° before inserting into the lateral lip of the bicipital groove on the humerus.",
+    "beginnerSummary": "The large fan-shaped chest muscle that pulls your arm across your chest and rotates it inward (used in push-ups and hugging).",
+    "medicalRelevance": "Forms the anterior axillary fold and anatomical border of the deltopectoral triangle (housing the cephalic vein used for pacemaker lead access); Poland syndrome presents with congenital unilateral absence of the sternocostal head.",
+    "relatedStructures": ["sternum", "clavicle", "humerus", "deltoid", "biceps-brachii"],
+    "interestingFacts": [
+      "Before attaching to the arm, the upper and lower chest muscle fibers twist under each other so the tendon lies flat and distributes tension evenly.",
+      "Swimmers and gymnasts rely heavily on pectoralis major and latissimus dorsi together to pull the body through water or onto rings."
+    ],
+    "maleStructureIds": ["muscular.pectoralis_major_muscle"],
+    "availability": "male-only",
+    "unavailableNote": "Skeletal muscles are modeled in the Complete Adult Male Atlas.",
+    "sourceCredit": "OpenStax Anatomy & Physiology 2e / TA2"
+  },
+  {
+    "id": "deltoid",
+    "anatomicalName": "Deltoid Muscle",
+    "commonName": "Shoulder Cap Muscle",
+    "latinName": "Musculus deltoideus",
+    "system": "muscular",
+    "category": "muscle",
+    "location": "Triangular multipennate muscle draping over the rounded contour of the lateral shoulder.",
+    "primaryFunction": "Primary abductor of the arm beyond the initial 15°, while its anterior fibers flex/medially rotate and posterior fibers extend/laterally rotate the humerus.",
+    "structureDescription": "Three distinct anatomical parts—clavicular (anterior), acromial (middle multipennate), and scapular spinal (posterior)—converging on the deltoid tuberosity of the mid-humerus and innervated by the axillary nerve.",
+    "beginnerSummary": "The thick cap-shaped shoulder muscle that lifts your arm out to the side, forward, or backward.",
+    "medicalRelevance": "Standard site for adult intramuscular vaccinations (chosen at ~2–3 fingerbreadths below the acromion to avoid axillary nerve or subdeltoid bursa injury); axillary nerve palsy following shoulder dislocation flattens the rounded shoulder contour.",
+    "relatedStructures": ["clavicle", "scapula", "humerus", "pectoralis-major", "trapezius"],
+    "interestingFacts": [
+      "Named after the inverted Greek triangle letter Delta (Δ) because of its tapered V-shaped silhouette over the shoulder.",
+      "Its dense multipennate middle fibers pack many short sarcomeres in parallel for raw lifting force."
+    ],
+    "maleStructureIds": ["muscular.deltoid_muscle"],
+    "availability": "male-only",
+    "unavailableNote": "Skeletal muscles are modeled in the Complete Adult Male Atlas.",
+    "sourceCredit": "OpenStax Anatomy & Physiology 2e / TA2"
+  },
+  {
+    "id": "biceps-brachii",
+    "anatomicalName": "Biceps Brachii Muscle",
+    "commonName": "Front Upper Arm Muscle",
+    "latinName": "Musculus biceps brachii",
+    "system": "muscular",
+    "category": "muscle",
+    "location": "Anterior compartment of the upper arm superficial to the brachialis muscle.",
+    "primaryFunction": "Powerful supinator of the flexed forearm (turning palm upward) and strong flexor of the elbow joint, while aiding shoulder flexion.",
+    "structureDescription": "Two-headed fusiform muscle whose short head arises from the coracoid process and long head tendon passes intra-articularly over the humeral head from the supraglenoid tubercle, uniting to insert into the radial tuberosity and bicipital aponeurosis.",
+    "beginnerSummary": "The prominent 'two-headed' muscle on the front of your upper arm that twists your palm upward and bends your elbow.",
+    "medicalRelevance": "Rupture of the long head tendon produces a classic 'Popeye deformity' bulge in the distal arm; the bicipital tendon reflex (C5–C6 via musculocutaneous nerve) tests upper brachial plexus integrity.",
+    "relatedStructures": ["humerus", "radius", "scapula", "triceps-brachii"],
+    "interestingFacts": [
+      "Because it attaches to the pivoting radius rather than the hinge-like ulna, the biceps is actually the body's strongest forearm supinator (like turning a right-handed screwdriver).",
+      "Crosses both the shoulder and elbow joints (a biarticular muscle) yet has zero bony attachment to the humerus shaft itself."
+    ],
+    "maleStructureIds": ["muscular.biceps_brachii_muscle"],
+    "availability": "male-only",
+    "unavailableNote": "Skeletal muscles are modeled in the Complete Adult Male Atlas.",
+    "sourceCredit": "OpenStax Anatomy & Physiology 2e / TA2"
+  },
+  {
+    "id": "triceps-brachii",
+    "anatomicalName": "Triceps Brachii Muscle",
+    "commonName": "Back Upper Arm Muscle",
+    "latinName": "Musculus triceps brachii",
+    "system": "muscular",
+    "category": "muscle",
+    "location": "Occupies the entire posterior compartment of the upper arm.",
+    "primaryFunction": "Sole primary extensor of the elbow joint (straightening the arm), acting directly against the biceps and brachialis.",
+    "structureDescription": "Three-headed muscle comprising the long head (originating on the infraglenoid tubercle of the scapula), lateral head, and deep medial head, converging into a broad tendon inserting on the olecranon process of the ulna under radial nerve control.",
+    "beginnerSummary": "The large three-headed muscle running down the back of your upper arm that straightens your elbow when pushing.",
+    "medicalRelevance": "Tests C7 spinal cord segment integrity via the triceps tendon reflex; radial nerve compression high in the axilla ('crutch palsy') paralyzes triceps extension, whereas midshaft humeral fractures often spare proximal branches to the long head.",
+    "relatedStructures": ["humerus", "ulna", "scapula", "biceps-brachii"],
+    "interestingFacts": [
+      "Although biceps attract the mirror spotlight, the triceps brachii contributes roughly two-thirds of total upper arm muscle mass.",
+      "Its long head passes between teres minor and teres major to help bound the triangular and quadrangular shoulder spaces."
+    ],
+    "maleStructureIds": ["muscular.triceps_brachii_muscle"],
+    "availability": "male-only",
+    "unavailableNote": "Skeletal muscles are modeled in the Complete Adult Male Atlas.",
+    "sourceCredit": "OpenStax Anatomy & Physiology 2e / TA2"
+  },
+  {
+    "id": "rectus-abdominis",
+    "anatomicalName": "Rectus Abdominis Muscle",
+    "commonName": "Six-Pack Abs",
+    "latinName": "Musculus rectus abdominis",
+    "system": "muscular",
+    "category": "muscle",
+    "location": "Paired vertical strap muscles running along the anterior midline of the abdomen on either side of the linea alba.",
+    "primaryFunction": "Flexes the lumbar spine, stabilizes the pelvis during locomotion, compresses abdominal viscera, and assists forceful exhalation.",
+    "structureDescription": "Elongated vertical paired strap extending from the pubic symphysis and crest upward to costal cartilages 5–7 and the xiphoid process, interrupted by 3–4 fibrous tendinous intersections and wrapped inside the rectus sheath.",
+    "beginnerSummary": "The long vertical muscle down the front of your belly crossed by fibrous bands that creates the visible 'six-pack' when flexed.",
+    "medicalRelevance": "The arcuate line marks the inferior limit of the posterior rectus sheath where inferior epigastric vessels enter directly behind the muscle; pregnancy or high intra-abdominal pressure can separate the midline linea alba (diastasis recti).",
+    "relatedStructures": ["sternum", "pelvis", "abdominal-obliques", "diaphragm"],
+    "interestingFacts": [
+      "The horizontal fibrous bands ('tendinous intersections') turn one continuous muscle belly into short high-leverage segments.",
+      "While commonly called a six-pack, most people anatomically have three tendinous intersections (creating 8 potential compartments when lower segments are included)."
+    ],
+    "maleStructureIds": ["muscular.rectus_abdominis_muscle_l", "muscular.rectus_abdominis_muscle_r"],
+    "availability": "male-only",
+    "unavailableNote": "Skeletal muscles are modeled in the Complete Adult Male Atlas.",
+    "sourceCredit": "OpenStax Anatomy & Physiology 2e / TA2"
+  },
+  {
+    "id": "abdominal-obliques",
+    "anatomicalName": "External & Internal Abdominal Obliques",
+    "commonName": "Side Ab Muscles (Obliques)",
+    "latinName": "Musculi obliqui abdominis",
+    "system": "muscular",
+    "category": "muscle",
+    "location": "Anterolateral abdominal wall spanning between the lower ribs and the iliac crest / linea alba.",
+    "primaryFunction": "Rotates and laterally flexes the trunk, braces lumbar core stability, compresses abdominal organs, and supports forced expiration.",
+    "structureDescription": "Two crossed muscular sheets: the superficial external oblique descends medially ('hands in pockets' fiber direction) with its lower rolled edge forming the inguinal ligament; the deeper internal oblique fans superomedially at right angles for multi-directional wall strength.",
+    "beginnerSummary": "Diagonal muscle sheets along your sides and waist whose criss-cross fibers twist your torso and brace your core like a corset.",
+    "medicalRelevance": "The external oblique aponeurosis forms the roof and superficial ring of the inguinal canal—the primary anatomic pathway involved in indirect and direct inguinal hernias.",
+    "relatedStructures": ["rectus-abdominis", "rib-cage", "pelvis", "diaphragm"],
+    "interestingFacts": [
+      "Just like plywood layers, the diagonal fibers of the external and internal obliques cross nearly perpendicular to each other to resist tearing under pressure.",
+      "Unilateral contraction of the right external oblique pairs naturally with the left internal oblique to rotate your torso leftward."
+    ],
+    "maleStructureIds": [
+      "muscular.external_abdominal_oblique_muscle_l",
+      "muscular.external_abdominal_oblique_muscle_r",
+      "muscular.internal_abdominal_oblique_muscle_l",
+      "muscular.internal_abdominal_oblique_muscle_r"
+    ],
+    "availability": "male-only",
+    "unavailableNote": "Skeletal muscles are modeled in the Complete Adult Male Atlas.",
+    "sourceCredit": "OpenStax Anatomy & Physiology 2e / TA2"
+  },
+  {
+    "id": "latissimus-dorsi",
+    "anatomicalName": "Latissimus Dorsi Muscle",
+    "commonName": "Lats (Broad Back Muscle)",
+    "latinName": "Musculus latissimus dorsi",
+    "system": "muscular",
+    "category": "muscle",
+    "location": "Broad triangular superficial sheet spanning the lower and mid-back up to the posterior axilla.",
+    "primaryFunction": "Extends, adducts, and medially rotates the humerus—pulling the body upward during climbing/pull-ups or pulling the arms downward forcibly.",
+    "structureDescription": "Widest muscle in the human body, originating via the thoracolumbar fascia, lower thoracic spines, iliac crest, and lower ribs before spiraling to insert into the floor of the intertubercular sulcus of the humerus; innervated by the thoracodorsal nerve.",
+    "beginnerSummary": "The huge wing-shaped muscle of your lower and middle back that pulls your arms down and back during climbing, rowing, or swimming.",
+    "medicalRelevance": "Frequently utilized as a reliable pedicled or free myocutaneous reconstructive flap in breast and chest-wall surgery; forms the lateral border of the triangle of auscultation (a thin acoustic window to hear breath sounds).",
+    "relatedStructures": ["trapezius", "scapula", "humerus", "spine", "pelvis"],
+    "interestingFacts": [
+      "Its Latin name literally translates to 'broadest [muscle] of the back', spanning from the hip crest all the way up into the armpit.",
+      "Because it connects pelvis to arm via the thoracolumbar fascia, lat tension also stabilizes the sacroiliac joints during brisk walking."
+    ],
+    "maleStructureIds": ["muscular.latissimus_dorsi_muscle_l", "muscular.latissimus_dorsi_muscle_r"],
+    "availability": "male-only",
+    "unavailableNote": "Skeletal muscles are modeled in the Complete Adult Male Atlas.",
+    "sourceCredit": "OpenStax Anatomy & Physiology 2e / TA2"
+  },
+  {
+    "id": "trapezius",
+    "anatomicalName": "Trapezius Muscle",
+    "commonName": "Traps (Upper Back & Neck Muscle)",
+    "latinName": "Musculus trapezius",
+    "system": "muscular",
+    "category": "muscle",
+    "location": "Superficial diamond-shaped muscle stretching from the occipital skull and neck vertebrae down to T12 and out to the shoulder blades.",
+    "primaryFunction": "Elevates (shrugs), retracts, depresses, and upward-rotates the scapula so the shoulder can elevate above 90°, while extending the neck.",
+    "structureDescription": "Three functional fiber groups—descending (upper), transverse (middle), and ascending (lower)—originating along the occipital protuberance, nuchal ligament, and C7–T12 spinous processes to insert along the lateral clavicle, acromion, and scapular spine.",
+    "beginnerSummary": "The large kite-shaped muscle across the back of your neck and upper shoulders that lets you shrug, pull shoulders back, and hold your head upright.",
+    "medicalRelevance": "Uniquely innervated for motor control by cranial nerve XI (spinal accessory nerve) rather than spinal plexus branches; iatrogenic CN XI injury in the posterior triangle causes shoulder droop and lateral scapular winging.",
+    "relatedStructures": ["scapula", "clavicle", "skull", "spine", "deltoid", "latissimus-dorsi"],
+    "interestingFacts": [
+      "Upper and lower trapezius fibers pull in opposite vertical directions at the same time—spinning the shoulder blade upward like two hands steering a wheel.",
+      "Despite moving the shoulder girdle, its primary motor command comes straight from the brain via the spinal accessory cranial nerve (CN XI)."
+    ],
+    "maleStructureIds": ["muscular.trapezius_muscle"],
+    "availability": "male-only",
+    "unavailableNote": "Skeletal muscles are modeled in the Complete Adult Male Atlas.",
+    "sourceCredit": "OpenStax Anatomy & Physiology 2e / TA2"
+  },
+  {
+    "id": "quadriceps-femoris",
+    "anatomicalName": "Quadriceps Femoris Group",
+    "commonName": "Quads (Front Thigh Muscles)",
+    "latinName": "Musculus quadriceps femoris",
+    "system": "muscular",
+    "category": "muscle",
+    "location": "Occupies the entire anterior compartment of the thigh.",
+    "primaryFunction": "Primary extensor of the knee joint (straightening the leg and braking descents); rectus femoris also flexes the hip.",
+    "structureDescription": "Four distinct muscle bellies—rectus femoris (superficial biarticular), vastus lateralis, vastus medialis (with oblique distal fibers stabilizing patellar tracking), and deep vastus intermedius—uniting via the quadriceps tendon across the patella to the tibial tuberosity.",
+    "beginnerSummary": "A powerful four-part muscle group on the front of your thigh that straightens your knee when standing up, climbing stairs, or kicking.",
+    "medicalRelevance": "Innervated by the femoral nerve; the patellar tendon reflex tests L3–L4 spinal cord integrity; vastus lateralis is the preferred anterolateral intramuscular injection site in infants and often adults.",
+    "relatedStructures": ["femur", "patella", "tibia", "hamstrings"],
+    "interestingFacts": [
+      "Together the four quadriceps muscles generate greater cross-sectional force than almost any other limb group in the body.",
+      "Rectus femoris is the only one of the four heads that crosses both the hip and knee joints."
+    ],
+    "maleStructureIds": [
+      "muscular.rectus_femoris_muscle_l",
+      "muscular.rectus_femoris_muscle_r",
+      "muscular.vastus_lateralis_muscle_l",
+      "muscular.vastus_lateralis_muscle_r",
+      "muscular.vastus_medialis_muscle_l",
+      "muscular.vastus_medialis_muscle_r",
+      "muscular.vastus_intermedius_muscle_l",
+      "muscular.vastus_intermedius_muscle_r"
+    ],
+    "availability": "male-only",
+    "unavailableNote": "Skeletal muscles are modeled in the Complete Adult Male Atlas.",
+    "sourceCredit": "OpenStax Anatomy & Physiology 2e / TA2"
+  },
+  {
+    "id": "hamstrings",
+    "anatomicalName": "Hamstring Muscle Group",
+    "commonName": "Hamstrings (Back Thigh Muscles)",
+    "latinName": "Musculi ischiocrurales",
+    "system": "muscular",
+    "category": "muscle",
+    "location": "Posterior compartment of the thigh extending from the ischial tuberosity down behind the knee.",
+    "primaryFunction": "Extends the hip joint during running propulsion and flexes the knee joint while controlling knee rotation.",
+    "structureDescription": "Composed of three muscles—lateral biceps femoris (long and short heads), posteromedial semitendinosus, and deep flat semimembranosus—originating on the ischial tuberosity (except the short head of biceps femoris) and bridging onto the fibula and medial tibia.",
+    "beginnerSummary": "Three large muscles along the back of your thigh that bend your knee and drive your hip backward when sprinting.",
+    "medicalRelevance": "Hamstring strains most often tear at the proximal myotendinous junction of the long head of biceps femoris during late swing phase of sprinting; distal semitendinosus and gracilis tendons are frequently harvested as ACL autografts.",
+    "relatedStructures": ["pelvis", "femur", "tibia", "fibula", "quadriceps-femoris", "sciatic-nerve"],
+    "interestingFacts": [
+      "In the late stages of sprinting, the hamstrings rapidly switch from lengthening brakes to explosive hip extensors in milliseconds.",
+      "Only the short head of biceps femoris escapes tibial-division sciatic innervation—it is supplied by the common fibular division instead."
+    ],
+    "maleStructureIds": [
+      "muscular.long_head_of_biceps_femoris_l",
+      "muscular.long_head_of_biceps_femoris_r",
+      "muscular.short_head_of_biceps_femoris_l",
+      "muscular.short_head_of_biceps_femoris_r",
+      "muscular.semitendinosus_muscle_l",
+      "muscular.semitendinosus_muscle_r",
+      "muscular.semimembranosus_muscle_l",
+      "muscular.semimembranosus_muscle_r"
+    ],
+    "availability": "male-only",
+    "unavailableNote": "Skeletal muscles are modeled in the Complete Adult Male Atlas.",
+    "sourceCredit": "OpenStax Anatomy & Physiology 2e / TA2"
+  },
+  {
+    "id": "gastrocnemius",
+    "anatomicalName": "Gastrocnemius Muscle",
+    "commonName": "Superficial Calf Muscle",
+    "latinName": "Musculus gastrocnemius",
+    "system": "muscular",
+    "category": "muscle",
+    "location": "Superficial posterior compartment of the lower leg spanning from just above the knee to the heel.",
+    "primaryFunction": "Generates rapid explosive plantarflexion of the ankle (pushing onto tiptoes during jumping and sprinting) and assists knee flexion.",
+    "structureDescription": "Double-headed muscle (medial and lateral heads originating on the distal posterior femoral condyles) forming the characteristic contoured bulge of the calf and merging distally with soleus into the calcaneal (Achilles) tendon.",
+    "beginnerSummary": "The visible twin-headed outer calf muscle that gives explosive spring when jumping, running, or rising onto tiptoes.",
+    "medicalRelevance": "Sudden forced dorsiflexion (e.g., tennis/basketball push-off) can tear the medial head aponeurosis ('tennis leg') or rupture the distal Achilles tendon; tested via the S1–S2 ankle jerk reflex.",
+    "relatedStructures": ["femur", "tibia", "foot-bones", "soleus"],
+    "interestingFacts": [
+      "Because it originates above the knee joint on the femur, gastrocnemius works hardest when the knee is straight (unlike soleus).",
+      "Named from Greek 'gaster' (stomach) + 'kneme' (leg)—literally 'belly of the leg'."
+    ],
+    "maleStructureIds": [
+      "muscular.lateral_head_of_gastrocnemius_l",
+      "muscular.lateral_head_of_gastrocnemius_r",
+      "muscular.medial_head_of_gastrocnemius_l",
+      "muscular.medial_head_of_gastrocnemius_r"
+    ],
+    "availability": "male-only",
+    "unavailableNote": "Skeletal muscles are modeled in the Complete Adult Male Atlas.",
+    "sourceCredit": "OpenStax Anatomy & Physiology 2e / TA2"
+  },
+  {
+    "id": "soleus",
+    "anatomicalName": "Soleus Muscle",
+    "commonName": "Deep Calf Muscle",
+    "latinName": "Musculus soleus",
+    "system": "muscular",
+    "category": "muscle",
+    "location": "Deep posterior compartment of the lower leg situated directly beneath the gastrocnemius.",
+    "primaryFunction": "Provides fatigue-resistant postural ankle plantarflexion (standing balance, walking) and serves as the body's 'peripheral venous heart' pumping blood upward from calf veins.",
+    "structureDescription": "Broad flat multipennate muscle originating solely below the knee along the posterior tibia and fibula, rich in slow-twitch Type I fibers and joining the gastrocnemius aponeurosis to form the calcaneal tendon.",
+    "beginnerSummary": "A broad, slow-twitch endurance muscle hidden under the outer calf that keeps you balanced standing upright and pumps blood up from your legs.",
+    "medicalRelevance": "Valveless soleal venous sinusoids form common silent origins of deep vein thrombosis (DVT) during prolonged immobilization; rising onto tiptoes with flexed knees isolates soleus strength.",
+    "relatedStructures": ["tibia", "fibula", "foot-bones", "gastrocnemius"],
+    "interestingFacts": [
+      "Unlike gastrocnemius, soleus is ~80–90% slow-twitch fatigue-resistant muscle so you can stand for hours without calf cramping.",
+      "Every step compresses deep soleal veins, returning pooled lower-limb blood against gravity toward the inferior vena cava."
+    ],
+    "maleStructureIds": ["muscular.soleus_muscle_l", "muscular.soleus_muscle_r"],
+    "availability": "male-only",
+    "unavailableNote": "Skeletal muscles are modeled in the Complete Adult Male Atlas.",
+    "sourceCredit": "OpenStax Anatomy & Physiology 2e / TA2"
+  },
+  {
+    "id": "diaphragm",
+    "anatomicalName": "Thoracic Diaphragm",
+    "commonName": "Breathing Muscle (Diaphragm)",
+    "latinName": "Diaphragma",
+    "system": "muscular",
+    "secondarySystems": ["respiratory"],
+    "category": "muscle",
+    "location": "Dome-shaped musculotendinous partition separating the thoracic cavity above from the abdominal cavity below.",
+    "primaryFunction": "Primary muscle of quiet inspiration; downward contraction lowers intrathoracic pressure to draw air into the lungs while compressing abdominal viscera.",
+    "structureDescription": "Parachute-shaped skeletal muscle with peripheral costal, sternal, and lumbar crural origins converging onto a central trefoil aponeurotic tendon pierced by three major apertures (caval opening T8, esophageal hiatus T10, aortic hiatus T12); innervated by the phrenic nerves (C3–C5).",
+    "beginnerSummary": "A thin dome-shaped sheet of muscle under your lungs and heart that flattens downward every time you breathe in.",
+    "medicalRelevance": "Because phrenic motor neurons originate at C3–C5 ('C3, 4, 5 keep the diaphragm alive'), lower cervical cord injuries preserve spontaneous breathing whereas high C1–C2 injuries cause ventilatory failure; sliding or paraesophageal hiatal hernias occur at the T10 hiatus.",
+    "relatedStructures": ["right-lung", "left-lung", "heart", "esophagus", "liver", "stomach", "aorta"],
+    "interestingFacts": [
+      "Hiccups are sudden involuntary spasms of the diaphragm followed by abrupt closure of the vocal folds in the larynx.",
+      "The right dome of the diaphragm sits roughly 1–2 cm higher than the left because the massive right lobe of the liver pushes up beneath it."
+    ],
+    "maleStructureIds": ["muscular.diaphragm"],
+    "availability": "male-only",
+    "unavailableNote": "Diaphragm mesh is part of the Muscular layer in the Complete Adult Male Atlas.",
+    "sourceCredit": "OpenStax Anatomy & Physiology 2e / TA2"
+  }
+]

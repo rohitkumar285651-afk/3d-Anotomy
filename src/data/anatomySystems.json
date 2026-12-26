@@ -1,0 +1,208 @@
+[
+  {
+    "id": "overview",
+    "name": "Overview (All Systems)",
+    "shortName": "Overview",
+    "description": "Complete multi-system view integrating musculoskeletal, visceral, neurovascular, and surface anatomy in true spatial proportion.",
+    "beginnerOverview": "Explore all major organ systems together or peel away outer layers like skin and muscles to inspect deeper internal structures.",
+    "accentColor": "#06b6d4",
+    "keyStructures": [
+      "brain",
+      "heart",
+      "right-lung",
+      "left-lung",
+      "liver",
+      "stomach",
+      "kidneys",
+      "skull",
+      "femur"
+    ]
+  },
+  {
+    "id": "skeletal",
+    "name": "Skeletal System",
+    "shortName": "Skeletal",
+    "description": "The rigid internal framework comprising axial bones (cranium, vertebral column, ribs, sternum) and appendicular bones of the upper and lower limbs, plus costal cartilages and joints.",
+    "beginnerOverview": "Bones provide structural support, protect vital organs like the brain and heart, anchor muscles for movement, and produce blood cells in bone marrow.",
+    "accentColor": "#e2d6b5",
+    "keyStructures": [
+      "skull",
+      "spine",
+      "rib-cage",
+      "sternum",
+      "clavicle",
+      "scapula",
+      "humerus",
+      "radius",
+      "ulna",
+      "pelvis",
+      "femur",
+      "patella",
+      "tibia",
+      "fibula",
+      "hand-bones",
+      "foot-bones"
+    ],
+    "unavailableInFemale": [
+      "HuBMAP Female Reference Atlas models the pelvis and vertebrae; skull, rib cage, and limb bones are provided in the Complete Male Atlas."
+    ]
+  },
+  {
+    "id": "muscular",
+    "name": "Muscular System",
+    "shortName": "Muscular",
+    "description": "Over 650 skeletal muscles and aponeuroses responsible for voluntary locomotion, posture, joint stabilization, and respiratory mechanics (diaphragm).",
+    "beginnerOverview": "Muscles pull on bones via tendons to create movement—from breathing with your diaphragm to flexing your arm or walking.",
+    "accentColor": "#dc584c",
+    "keyStructures": [
+      "pectoralis-major",
+      "deltoid",
+      "biceps-brachii",
+      "triceps-brachii",
+      "rectus-abdominis",
+      "abdominal-obliques",
+      "latissimus-dorsi",
+      "trapezius",
+      "quadriceps-femoris",
+      "hamstrings",
+      "gastrocnemius",
+      "soleus",
+      "diaphragm"
+    ],
+    "unavailableInFemale": [
+      "Skeletal muscles are not included in the HuBMAP Female Reference Organ Library; switch to the Male Atlas to explore full musculature."
+    ]
+  },
+  {
+    "id": "nervous",
+    "name": "Nervous System",
+    "shortName": "Nervous",
+    "description": "The central nervous system (cerebral hemispheres, cerebellum, brainstem, spinal cord) and peripheral nervous system (cranial nerves, plexuses, spinal and peripheral nerves).",
+    "beginnerOverview": "The body's rapid electrical communication network: the brain processes thoughts and commands, the spinal cord relays signals, and nerves connect every tissue.",
+    "accentColor": "#facc15",
+    "keyStructures": [
+      "brain",
+      "spinal-cord",
+      "brachial-plexus",
+      "vagus-nerve",
+      "sciatic-nerve"
+    ],
+    "unavailableInFemale": [
+      "HuBMAP Female Reference Atlas models the brain and spinal cord; peripheral nerve plexuses are provided in the Complete Male Atlas."
+    ]
+  },
+  {
+    "id": "cardiovascular",
+    "name": "Cardiovascular System",
+    "shortName": "Cardiovascular",
+    "description": "The four-chambered heart, systemic arterial tree (aorta, carotid, subclavian, iliac, femoral arteries), pulmonary circulation, and systemic venous return (SVC, IVC, jugular veins).",
+    "beginnerOverview": "The heart pumps oxygen-rich blood through arteries to every cell and receives oxygen-poor blood back through veins.",
+    "accentColor": "#ef4444",
+    "keyStructures": [
+      "heart",
+      "aorta",
+      "superior-vena-cava",
+      "inferior-vena-cava",
+      "pulmonary-arteries",
+      "pulmonary-veins",
+      "carotid-arteries",
+      "jugular-veins"
+    ]
+  },
+  {
+    "id": "respiratory",
+    "name": "Respiratory System",
+    "shortName": "Respiratory",
+    "description": "Conducting airways (nasal cavity, pharynx, larynx, trachea, bronchi), gas-exchanging right and left pulmonary lobes, pleura, and the primary muscle of inspiration, the diaphragm.",
+    "beginnerOverview": "Brings inhaled oxygen into the lungs to enter the bloodstream and removes carbon dioxide when you exhale.",
+    "accentColor": "#f472b6",
+    "keyStructures": [
+      "nasal-cavity",
+      "larynx",
+      "trachea",
+      "bronchi",
+      "right-lung",
+      "left-lung",
+      "diaphragm"
+    ],
+    "unavailableInFemale": [
+      "Diaphragm mesh is part of the Muscular layer in the Complete Male Atlas; female model includes larynx, trachea, main bronchi, and lungs."
+    ]
+  },
+  {
+    "id": "digestive",
+    "name": "Digestive System",
+    "shortName": "Digestive",
+    "description": "The gastrointestinal tract (esophagus, stomach, duodenum, jejunum/small intestine, colon) and accessory digestive organs (liver, gallbladder, pancreas, salivary glands).",
+    "beginnerOverview": "Breaks down food mechanically and chemically, absorbs nutrients and water into the bloodstream, and eliminates solid waste.",
+    "accentColor": "#fb923c",
+    "keyStructures": [
+      "esophagus",
+      "stomach",
+      "liver",
+      "gallbladder",
+      "pancreas",
+      "small-intestine",
+      "large-intestine"
+    ],
+    "unavailableInMale": [
+      "Rectum is not modeled as a separate mesh in Z-Anatomy 1.2.0 (sigmoid colon is the distalmost modeled colon segment); Ileum is combined within the jejunoileal small intestine loop."
+    ],
+    "unavailableInFemale": [
+      "Esophagus, stomach, and separate rectum meshes are omitted in the HuBMAP Female Reference Organ set; liver, gallbladder, pancreas, small intestine, and large intestine are modeled."
+    ]
+  },
+  {
+    "id": "urinary",
+    "name": "Urinary System",
+    "shortName": "Urinary",
+    "description": "Retroperitoneal kidneys (cortex, medulla, pyramids, renal pelvis), ureters, muscular urinary bladder, and urethra regulating fluid balance, electrolytes, and metabolic waste excretion.",
+    "beginnerOverview": "Filters waste products and excess water from blood in the kidneys to form urine, which travels down the ureters to the bladder.",
+    "accentColor": "#fbbf24",
+    "keyStructures": [
+      "kidneys",
+      "ureters",
+      "urinary-bladder",
+      "urethra"
+    ]
+  },
+  {
+    "id": "reproductive",
+    "name": "Reproductive System",
+    "shortName": "Reproductive",
+    "description": "Sex-specific gonads, gamete ducts, and accessory reproductive organs. Switch between Male and Female anatomical models in the top bar to inspect both anatomies.",
+    "beginnerOverview": "Produces gametes (sperm or ova) and sex hormones; in females, the uterus also supports fetal development.",
+    "accentColor": "#c084fc",
+    "keyStructures": [
+      "prostate",
+      "testes",
+      "uterus",
+      "ovaries",
+      "fallopian-tubes",
+      "vagina"
+    ]
+  },
+  {
+    "id": "lymphatic",
+    "name": "Lymphatic & Immune System",
+    "shortName": "Lymphatic",
+    "description": "Primary lymphoid organs (thymus) and secondary lymphoid tissues (spleen, regional lymph nodes) returning interstitial fluid to venous circulation and coordinating immune surveillance.",
+    "beginnerOverview": "Drains excess fluid from tissues, filters pathogens, and houses white blood cells that defend the body.",
+    "accentColor": "#84cc16",
+    "keyStructures": [
+      "spleen",
+      "thymus"
+    ]
+  },
+  {
+    "id": "integumentary",
+    "name": "Integumentary (Body Surface)",
+    "shortName": "Body Surface",
+    "description": "Outer anatomical surface regions representing the cutaneous boundary of the body; supports translucent mode to inspect internal organs in situ.",
+    "beginnerOverview": "The outer skin shell lets you orient organs inside the body—make it semi-transparent to see organs right through the torso.",
+    "accentColor": "#e2b095",
+    "keyStructures": [
+      "body-surface"
+    ]
+  }
+]

@@ -1,0 +1,303 @@
+[
+  {
+    "id": "q-1",
+    "kind": "identification-3d",
+    "system": "cardiovascular",
+    "difficulty": "foundation",
+    "prompt": "Click directly on the four-chambered muscular organ in the middle mediastinum that pumps blood into both pulmonary and systemic circuits.",
+    "targetStructureId": "heart",
+    "options": ["Heart", "Thymus", "Right Lung", "Stomach"],
+    "correctIndex": 0,
+    "explanation": "The Heart sits in the middle mediastinum tilted slightly leftward behind the sternum, separating low-pressure pulmonary circulation (right side) from high-pressure systemic output (left side)."
+  },
+  {
+    "id": "q-2",
+    "kind": "identification-3d",
+    "system": "digestive",
+    "difficulty": "foundation",
+    "prompt": "Identify and click the largest solid internal organ located tucked beneath the right hemidiaphragm that manufactures bile and detoxifies portal venous blood.",
+    "targetStructureId": "liver",
+    "options": ["Stomach", "Liver", "Pancreas", "Spleen"],
+    "correctIndex": 1,
+    "explanation": "The Liver occupies the right upper quadrant beneath the right ribs and produces continuous bile stored in the gallbladder below its right lobe."
+  },
+  {
+    "id": "q-3",
+    "kind": "identification-3d",
+    "system": "urinary",
+    "difficulty": "foundation",
+    "prompt": "Locate and click one of the paired bean-shaped retroperitoneal organs flanking the T12–L3 spine that filter blood plasma to form urine.",
+    "targetStructureId": "kidneys",
+    "options": ["Spleen", "Gallbladder", "Kidneys", "Urinary Bladder"],
+    "correctIndex": 2,
+    "explanation": "The paired Kidneys sit retroperitoneally against the posterior abdominal wall; the right kidney sits slightly lower due to the overlying liver."
+  },
+  {
+    "id": "q-4",
+    "kind": "identification-3d",
+    "system": "nervous",
+    "difficulty": "foundation",
+    "prompt": "Click the primary central nervous system organ enclosed inside the cranial vault.",
+    "targetStructureId": "brain",
+    "options": ["Brain", "Spinal Cord", "Larynx", "Vagus Nerve"],
+    "correctIndex": 0,
+    "explanation": "The Brain (encephalon)—composed of cerebrum, cerebellum, and brainstem—integrates conscious thought, sensation, motor output, and vital autonomic drives."
+  },
+  {
+    "id": "q-5",
+    "kind": "identification-3d",
+    "system": "skeletal",
+    "difficulty": "foundation",
+    "prompt": "Click the longest and heaviest long bone in the human body bridging the hip acetabulum down to the knee.",
+    "targetStructureId": "femur",
+    "options": ["Humerus", "Tibia", "Femur", "Radius"],
+    "correctIndex": 2,
+    "explanation": "The Femur accounts for roughly one-quarter of standing height and transfers upper-body weight across the hip and knee joints."
+  },
+  {
+    "id": "q-6",
+    "kind": "identification-3d",
+    "system": "respiratory",
+    "difficulty": "intermediate",
+    "prompt": "Click the C-ringed midline airway tube descending anterior to the esophagus down to the carina.",
+    "targetStructureId": "trachea",
+    "options": ["Esophagus", "Trachea", "Superior Vena Cava", "Sternum"],
+    "correctIndex": 1,
+    "explanation": "The Trachea is braced open by 16–20 C-shaped hyaline cartilage rings anteriorly with smooth trachealis muscle posteriorly."
+  },
+  {
+    "id": "q-7",
+    "kind": "identification-3d",
+    "system": "muscular",
+    "difficulty": "intermediate",
+    "prompt": "Click the dome-shaped musculotendinous breathing partition separating the thoracic and abdominal cavities.",
+    "targetStructureId": "diaphragm",
+    "options": ["Rectus Abdominis", "Diaphragm", "Pectoralis Major", "Latissimus Dorsi"],
+    "correctIndex": 1,
+    "explanation": "The Thoracic Diaphragm (innervated by phrenic nerves C3–C5) accounts for ~75% of quiet inspiratory chest expansion."
+  },
+  {
+    "id": "q-8",
+    "kind": "identification-3d",
+    "system": "lymphatic",
+    "difficulty": "intermediate",
+    "prompt": "Click the lymphoid blood-filtering organ tucked in the left upper quadrant lateral to the stomach under ribs 9–11.",
+    "targetStructureId": "spleen",
+    "options": ["Gallbladder", "Pancreas", "Spleen", "Thymus"],
+    "correctIndex": 2,
+    "explanation": "Unlike lymph nodes, the Spleen filters whole circulating blood directly—clearing senescent erythrocytes and mounting humoral immune defense."
+  },
+  {
+    "id": "q-9",
+    "kind": "function",
+    "system": "cardiovascular",
+    "difficulty": "foundation",
+    "prompt": "Which adult blood vessels are unique because they carry freshly oxygenated blood BACK toward the left atrium of the heart?",
+    "targetStructureId": "pulmonary-veins",
+    "options": ["Pulmonary Arteries", "Pulmonary Veins", "Superior Vena Cava", "Carotid Arteries"],
+    "correctIndex": 1,
+    "explanation": "Veins always flow toward the heart. The four pulmonary veins return oxygenated blood from both lung hila into the left atrium."
+  },
+  {
+    "id": "q-10",
+    "kind": "function",
+    "system": "digestive",
+    "difficulty": "foundation",
+    "prompt": "Where does bile produced continuously by hepatocytes get stored and concentrated between meals?",
+    "targetStructureId": "gallbladder",
+    "options": ["Pancreas", "Spleen", "Gallbladder", "Duodenum"],
+    "correctIndex": 2,
+    "explanation": "The Gallbladder concentrates liver bile 5–10x and contracts under cholecystokinin (CCK) stimulation when dietary fats enter the duodenum."
+  },
+  {
+    "id": "q-11",
+    "kind": "system",
+    "system": "skeletal",
+    "difficulty": "intermediate",
+    "prompt": "Which skeletal bone contains the olecranon process (the palpable bony tip of the elbow) and remains stationary as the radius pivots across it?",
+    "targetStructureId": "ulna",
+    "options": ["Humerus", "Clavicle", "Ulna", "Radius"],
+    "correctIndex": 2,
+    "explanation": "The medial Ulna articulates snugly around the humeral trochlea via its C-shaped trochlear notch and posterior olecranon while the lateral radius pronates/supinates."
+  },
+  {
+    "id": "q-12",
+    "kind": "clinical",
+    "system": "respiratory",
+    "difficulty": "clinical",
+    "prompt": "An aspirated foreign body (such as a peanut) most commonly lodges in which airway structure due to its wider lumen and steeper vertical angle (~25°)?",
+    "targetStructureId": "bronchi",
+    "options": ["Left Main Bronchus", "Right Main Bronchus", "Larynx", "Trachealis Muscle"],
+    "correctIndex": 1,
+    "explanation": "The Right Main Bronchus is shorter, wider, and drops nearly vertically inline with the trachea compared with the sharper ~45° leftward deviation of the left main bronchus."
+  },
+  {
+    "id": "q-13",
+    "kind": "clinical",
+    "system": "nervous",
+    "difficulty": "clinical",
+    "prompt": "Because the adult spinal cord typically ends at the L1–L2 conus medullaris, at which vertebral level is a diagnostic lumbar puncture safely performed?",
+    "targetStructureId": "spinal-cord",
+    "options": ["T10–T11", "T12–L1", "L3–L4 or L4–L5", "S3–S4"],
+    "correctIndex": 2,
+    "explanation": "Sampling cerebrospinal fluid at L3–L4 or L4–L5 safely enters the lumbar cistern containing mobile cauda equina roots without risking spinal cord needle trauma."
+  },
+  {
+    "id": "q-14",
+    "kind": "function",
+    "system": "muscular",
+    "difficulty": "intermediate",
+    "prompt": "Which muscle attaches onto the radial tuberosity and acts as the strongest supinator of the flexed forearm in addition to flexing the elbow?",
+    "targetStructureId": "biceps-brachii",
+    "options": ["Triceps Brachii", "Deltoid", "Biceps Brachii", "Pectoralis Major"],
+    "correctIndex": 2,
+    "explanation": "Because the Biceps Brachii inserts onto the pivoting radius rather than the hinge ulna, its contraction strongly turns the palm upward (supination) and flexes the elbow."
+  },
+  {
+    "id": "q-15",
+    "kind": "clinical",
+    "system": "skeletal",
+    "difficulty": "clinical",
+    "prompt": "What classic injury threatens the radial nerve running along the posterior spiral groove of the bone shaft, causing wrist drop?",
+    "targetStructureId": "humerus",
+    "options": ["Midshaft Humeral Fracture", "Clavicle Fracture", "Femoral Neck Fracture", "Colles Distal Radius Fracture"],
+    "correctIndex": 0,
+    "explanation": "The radial nerve hugs the posterior midshaft humerus directly inside the radial groove; fractures here spare triceps long-head innervation while paralyzing forearm/wrist extensors."
+  },
+  {
+    "id": "q-16",
+    "kind": "function",
+    "system": "lymphatic",
+    "difficulty": "intermediate",
+    "prompt": "Located immediately behind the sternal manubrium, which primary lymphoid organ educates immature bone-marrow T lymphocytes to tolerate self tissues?",
+    "targetStructureId": "thymus",
+    "options": ["Spleen", "Thymus", "Pancreas", "Kidney"],
+    "correctIndex": 1,
+    "explanation": "The bilobed Thymus performs positive and negative selection of maturing T cells, shrinking via fatty involution after puberty."
+  },
+  {
+    "id": "q-17",
+    "kind": "clinical",
+    "system": "reproductive",
+    "difficulty": "clinical",
+    "prompt": "Where does physiological fertilization of an ovulated oocyte normally occur before implantation inside the uterine endometrium?",
+    "targetStructureId": "fallopian-tubes",
+    "options": ["Ovary Cortex", "Ampulla of the Fallopian Tube", "Cervical Canal", "Uterine Trigone"],
+    "correctIndex": 1,
+    "explanation": "The dilated lateral ampulla of the Uterine (Fallopian) Tube is the typical site of fertilization—as well as the commonest site for ectopic pregnancy if ciliary transport fails."
+  },
+  {
+    "id": "q-18",
+    "kind": "system",
+    "system": "muscular",
+    "difficulty": "intermediate",
+    "prompt": "Which broad flat deep calf muscle consists largely of slow-twitch fibers for standing posture AND compresses valveless venous sinuses to pump blood upward?",
+    "targetStructureId": "soleus",
+    "options": ["Gastrocnemius", "Soleus", "Vastus Lateralis", "Semitendinosus"],
+    "correctIndex": 1,
+    "explanation": "Originating strictly below the knee on tibia and fibula, the slow-twitch Soleus provides sustained postural ankle control and drives deep calf venous return."
+  },
+  {
+    "id": "q-19",
+    "kind": "clinical",
+    "system": "urinary",
+    "difficulty": "clinical",
+    "prompt": "Why do ascending bacterial urinary tract infections (UTIs) occur markedly more frequently in biological females than males?",
+    "targetStructureId": "urethra",
+    "options": ["Absent prostatic secretions only", "Much shorter straight female urethra (~4 cm vs. ~20 cm)", "Higher kidney location", "Lack of detrusor muscle"],
+    "correctIndex": 1,
+    "explanation": "The ~4 cm female urethra opens near perineal flora and offers far shorter upward bacterial transit distance into the bladder than the ~18–20 cm segmented male urethra."
+  },
+  {
+    "id": "q-20",
+    "kind": "clinical",
+    "system": "nervous",
+    "difficulty": "clinical",
+    "prompt": "Which cranial nerve provides parasympathetic cardiac slowing and GI motility AND gives off the left recurrent laryngeal branch looping underneath the aortic arch?",
+    "targetStructureId": "vagus-nerve",
+    "options": ["Sciatic Nerve", "Brachial Plexus", "Vagus Nerve (CN X)", "Spinal Accessory Nerve (CN XI)"],
+    "correctIndex": 2,
+    "explanation": "The Vagus Nerve (CN X) supplies ~75% of bodily parasympathetic fibers and innervates most intrinsic laryngeal muscles via the recurrent laryngeal nerve."
+  },
+  {
+    "id": "q-21",
+    "kind": "function",
+    "system": "digestive",
+    "difficulty": "intermediate",
+    "prompt": "Roughly 6 meters long uncoiled, which organ amplifies nutrient absorption ~600-fold through circular folds, villi, and microvilli?",
+    "targetStructureId": "small-intestine",
+    "options": ["Esophagus", "Stomach", "Small Intestine", "Large Intestine"],
+    "correctIndex": 2,
+    "explanation": "Though narrower in diameter (~2.5–3 cm) than the colon, the Small Intestine (duodenum, jejunum, ileum) handles ~90% of nutrient and water absorption."
+  },
+  {
+    "id": "q-22",
+    "kind": "clinical",
+    "system": "cardiovascular",
+    "difficulty": "clinical",
+    "prompt": "In the femoral triangle beneath the inguinal ligament, what is the lateral-to-medial anatomic arrangement rememberable by 'NAVEL'?",
+    "targetStructureId": "femoral-artery",
+    "options": [
+      "Vein, Artery, Nerve, Lymphatics",
+      "Nerve, Artery, Vein, Empty space, Lymphatics",
+      "Artery, Nerve, Vein, Capsule",
+      "Lymphatics, Vein, Artery, Nerve"
+    ],
+    "correctIndex": 1,
+    "explanation": "Running lateral to medial across the groin crease: Femoral Nerve (lateral to sheath), Femoral Artery, Femoral Vein, Femoral Canal (empty space), and deep inguinal Lymphatics."
+  },
+  {
+    "id": "q-23",
+    "kind": "system",
+    "system": "skeletal",
+    "difficulty": "foundation",
+    "prompt": "Which large diamond-shaped back muscle is uniquely innervated by Cranial Nerve XI (Spinal Accessory) to shrug and upwardly rotate the scapula?",
+    "targetStructureId": "trapezius",
+    "options": ["Latissimus Dorsi", "Pectoralis Major", "Trapezius", "Deltoid"],
+    "correctIndex": 2,
+    "explanation": "Trapezius spans from occiput and C7–T12 out to the clavicle and scapula and relies on CN XI for motor elevation/retraction."
+  },
+  {
+    "id": "q-24",
+    "kind": "identification-3d",
+    "system": "reproductive",
+    "difficulty": "intermediate",
+    "prompt": "Identify and click the hollow pear-shaped muscular organ centered above the urinary bladder inside the female pelvic model.",
+    "targetStructureId": "uterus",
+    "options": ["Urinary Bladder", "Uterus", "Large Intestine", "Ovary"],
+    "correctIndex": 1,
+    "explanation": "Positioned between the anterior urinary bladder and posterior rectum inside the female true pelvis, the Uterus supports endometrial cycling and gestation."
+  },
+  {
+    "id": "q-25",
+    "kind": "function",
+    "system": "respiratory",
+    "difficulty": "foundation",
+    "prompt": "Why does the Left Lung possess only two lobes (Superior and Inferior) plus an anterior cardiac notch compared to three lobes on the right?",
+    "targetStructureId": "left-lung",
+    "options": [
+      "To sit lower over the stomach",
+      "To accommodate the leftward-tilted heart and pericardium",
+      "Because it lacks secondary bronchi",
+      "Because the left diaphragm sits higher"
+    ],
+    "correctIndex": 1,
+    "explanation": "The cardiac apex projects into the left hemithorax, carving out the cardiac notch and reducing left lung volume slightly (~45% of total capacity vs. ~55% right)."
+  },
+  {
+    "id": "q-26",
+    "kind": "clinical",
+    "system": "skeletal",
+    "difficulty": "clinical",
+    "prompt": "What two landmarks meet at the Sternal Angle (Angle of Louis), used clinically as the universal reference to count the second rib and locate tracheal bifurcation?",
+    "targetStructureId": "sternum",
+    "options": [
+      "Xiphoid process and 7th rib",
+      "Manubrium and Body of the Sternum (T4–T5)",
+      "Clavicle and Acromion",
+      "Body of Sternum and Clavicle"
+    ],
+    "correctIndex": 1,
+    "explanation": "The Manubriosternal joint forms a palpable ridge aligning precisely with the 2nd costal cartilage anteriorly and T4–T5 intervertebral disc (carina / aortic arch plane) posteriorly."
+  }
+]
